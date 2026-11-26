@@ -10,7 +10,7 @@
     />
     <title>The Game | Bloody Claire</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <main class="main">
@@ -77,6 +77,96 @@
           </article>
         </div>
       </section>
+      <section class="panel">
+        <h2>Game Requisite Checker</h2>
+        <form class="font-px">
+          <div>
+            <label for="cpu-select">CPU CORES</label>
+            <select name="cpu-select" id="cpu-select">
+              <option value="1">
+                1
+              </option>
+              <option value="2">
+                2
+              </option>
+              <option value="4">
+                4+
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label for="ram-select">RAM GB</label>
+            <select name="ram-select" id="ram-select">
+              <option value="1">
+                1
+              </option>
+              <option value="2">
+                2
+              </option>
+              <option value="4">
+                4
+              </option>
+              <option value="8">
+                8+
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label for="gpu-select">GPU YEAR</label>
+            <select name="gpu-select" id="gpu-select">
+              <option value="2016">
+                2016
+              </option>
+              <option value="2017">
+                2017
+              </option>
+              <option value="2018+">
+                2018+
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label for="os-select">Operating System</label>
+            <select name="os-select" id="os-select">
+              <option value="windows">
+                Windows 10+
+              </option>
+              <option value="linux">
+                Linux
+              </option>
+              <option value="darwin">
+                MacOS
+              </option>
+              <option value="nerpa">
+                NerpaOS
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label for="disk-select">Disk Space</label>
+            <select name="disk-select" id="disk-select">
+              <option value="windows">
+                1GB
+              </option>
+              <option value="linux">
+                2GB
+              </option>
+              <option value="darwin">
+                10GB
+              </option>
+              <option value="nerpa">
+                20+GB
+              </option>
+            </select>
+          </div>
+          <button type="button" class="button button-full font-px" id="btn-check">CHECK YOUR PC</button>
+          <p id="result"></p>
+        </form>
+      </section>
     </main>
     <footer>
       <p>© Bloody Claire · An independent game by alek0dev</p>
@@ -85,5 +175,7 @@
         <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a>
       </p>
     </footer>
+  <script src="js/req-checker.js">
+  </script>
   </body>
 </html>

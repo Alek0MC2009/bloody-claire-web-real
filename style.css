@@ -26,6 +26,8 @@
   height: auto;
   margin: 20px auto;
 }
+
+
 .button-full {
   margin-top: 10px;
   width: 100%;
@@ -56,7 +58,10 @@ body {
 li::marker {
   content: "* ";
 }
-
+.font-px {
+  font-family: var(--pixel-font), serif;
+  font-size: 1.5rem;
+}
 body::after {
   content: "";
   position: fixed;
@@ -286,4 +291,50 @@ footer a {
   html {
     scroll-behavior: auto;
   }
+}
+
+
+
+/* Form controls */
+select,
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  color: #fff;
+  background-color: #100003;
+  border: 2px solid var(--red-dark);
+  border-radius: 0;
+  font-family: var(--ui-font);
+  font-size: 1.5rem;
+  outline: none;
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+
+  padding-right: 38px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23ff0000' d='M1 3h10L6 9z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+select:hover,
+input:hover,
+textarea:hover {
+  border-color: var(--red);
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  border-color: var(--bevel-light);
+  box-shadow: 0 0 6px var(--red-dark);
+}
+
+select option {
+  color: #fff;
+  background-color: #100003;
 }
