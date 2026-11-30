@@ -1,4 +1,3 @@
-
 const btnCheck = document.getElementById("btn-check");
 const resultContainer = document.getElementById("result");
 
@@ -89,7 +88,11 @@ function checkRequirements() {
         messages.push("Everything looks promising. Welcome to Morrow City.");
     }
 
-    resultContainer.innerHTML = messages.join("<br>");
+    resultContainer.innerHTML = `
+    <ul>
+        ${messages.map(message => `<li>${message}</li>`).join("")}
+    </ul>
+`;
 }
 
 btnCheck.addEventListener("click", checkRequirements);
